@@ -1,11 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Revisão de Fundamentos Web</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <header class="cabecalho">
+        <h1>O que aprendemos em Programação Web!</h1>
+    </header>
+
+    <main>
+        <h2>Os Três Pilares</h2>
+        <section>
+            <p>
+                Este projeto de revisão une HTML, CSS e JavaScript(JS).
+                O HTML fornece a estrutura, o CSS dá a aparência, e o JS adiciona o comportamento.
+            </p>
+            <ul>
+                <li>HTML: Estrutura básica (Tags)</li>
+                <li>CSS: Estilo e Cores (Seletores)</li>
+                <li>JS: Comportamento e Interatividade (DOM)</li>
+            </ul>
+        </section>
+        
+        <hr> <button id="meu-botao" onclick="alternarMensagem()">
+            Mostrar a Ação do JavaScript
+        </button>
+
+        <div id="caixa-secreta">
+            <h3>DOM Manipulado com Sucesso!</h3>
+            <p>O JavaScript usou o ID para mudar meu estilo de `display: none` para `display: block`.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Revisão de Fundamentos</p>
+    </footer>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
